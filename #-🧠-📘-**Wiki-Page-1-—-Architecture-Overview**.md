@@ -1,7 +1,3 @@
-# 🧠 📘 **Wiki Page 1 — Architecture Overview**
-
----
-
 # 🧠 ProjectLens — Architecture Overview
 
 ## 📌 Purpose
